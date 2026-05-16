@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MadhuMarga" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color: Honey Amber -->
+        <item name="colorPrimary">@color/honey_amber</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/honey_amber</item>
+        <item name="colorOnPrimaryContainer">@color/dark_brown</item>
+
+        <!-- Secondary: Dark Brown -->
+        <item name="colorSecondary">@color/dark_brown</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorSecondaryContainer">#FFDDB3</item>
+        <item name="colorOnSecondaryContainer">@color/dark_brown</item>
+
+        <!-- Background & Surface: Cream White -->
+        <item name="android:colorBackground">@color/cream_white</item>
+        <item name="colorSurface">@color/cream_white</item>
+        <item name="colorOnSurface">@color/dark_brown</item>
+        <item name="colorSurfaceVariant">#FFF3DC</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/honey_amber_dark</item>
+        <item name="android:navigationBarColor">@color/cream_white</item>
+
+        <!-- Radio button tint -->
+        <item name="colorControlActivated">@color/honey_amber</item>
+    </style>
+
+</resources>

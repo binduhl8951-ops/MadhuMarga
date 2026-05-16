@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.madhumarga.ui.home.HomeFragment"
+        android:label="Madhu-Marga"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_home_to_add_hive"
+            app:destination="@id/addHiveFragment" />
+        <action
+            android:id="@+id/action_home_to_inspection"
+            app:destination="@id/inspectionLogFragment" />
+        <action
+            android:id="@+id/action_home_to_harvest"
+            app:destination="@id/harvestTrackerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addHiveFragment"
+        android:name="com.example.madhumarga.ui.hive.AddHiveFragment"
+        android:label="Add Hive"
+        tools:layout="@layout/fragment_add_hive" />
+
+    <fragment
+        android:id="@+id/inspectionLogFragment"
+        android:name="com.example.madhumarga.ui.inspection.InspectionLogFragment"
+        android:label="Inspection Log"
+        tools:layout="@layout/fragment_inspection_log">
+
+        <argument
+            android:name="hiveId"
+            app:argType="string" />
+        <argument
+            android:name="hiveName"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/harvestTrackerFragment"
+        android:name="com.example.madhumarga.ui.harvest.HarvestTrackerFragment"
+        android:label="Harvest Tracker"
+        tools:layout="@layout/fragment_harvest_tracker">
+
+        <argument
+            android:name="hiveId"
+            app:argType="string" />
+        <argument
+            android:name="hiveName"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

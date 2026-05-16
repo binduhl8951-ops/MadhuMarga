@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "191404504174",
+    "project_id": "madhu-marga1",
+    "storage_bucket": "madhu-marga1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191404504174:android:364ba86cbe01d24640e27f",
+        "android_client_info": {
+          "package_name": "com.example.madhumarga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7-hSAqCL4nRi51waz57Iv2d0vzoUVZr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

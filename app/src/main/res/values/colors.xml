@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette -->
+    <color name="honey_amber">#F6A800</color>
+    <color name="honey_amber_dark">#C68200</color>
+    <color name="cream_white">#FFFDF7</color>
+    <color name="dark_brown">#4A2C00</color>
+
+    <!-- Alert -->
+    <color name="alert_red">#CC0000</color>
+    <color name="alert_red_bg">#FFEBEB</color>
+
+    <!-- Material3 seed colors (used by theme) -->
+    <color name="md_theme_light_primary">#F6A800</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_secondary">#4A2C00</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_background">#FFFDF7</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_surface">#FFFDF7</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+</resources>

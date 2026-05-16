@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Madhu-Marga</string>
+    <string name="add_hive">Add Hive</string>
+    <string name="save_hive">Save Hive</string>
+    <string name="hive_name_hint">Hive Name</string>
+    <string name="location_hint">Location (optional)</string>
+    <string name="inspection_log">Inspection Log</string>
+    <string name="harvest_tracker">Harvest Tracker</string>
+    <string name="save_inspection">Save Inspection</string>
+    <string name="log_harvest">Log Harvest</string>
+    <string name="no_hives">No hives yet.\nTap + to register your first hive.</string>
+    <string name="no_inspections">No inspections recorded yet.</string>
+    <string name="no_harvests">No harvests logged yet.</string>
+    <string name="total_harvested">Total Harvested</string>
+</resources>
